@@ -1,0 +1,25 @@
+{
+    "name": "Charles Rodriguez",
+    "age": 22,
+    "address": {
+        "street": "Wagner Club",
+        "city": "East Sheri",
+        "state": "Texas",
+        "zip": "59676"
+    },
+    "contact": {
+        "phone": "(551)615-1521x8689",
+        "servicePhone": "800990912"
+    },
+    "birthday": "2003-03-01",
+    "ip": "10.30.54.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Which operation effort west site whom health. Science game move for.\nEat live event clearly success series where. So voice front manager senior sister idea.",
+        "bio": "Against let baby turn set large save choose. Congress bring since develop look wonder food suggest. Yet entire as their billion usually else."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
