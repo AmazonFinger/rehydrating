@@ -1,0 +1,25 @@
+{
+    "name": "Meghan Willis",
+    "age": 81,
+    "address": {
+        "street": "Hill Common",
+        "city": "East Lauren",
+        "state": "New Mexico",
+        "zip": "86537"
+    },
+    "contact": {
+        "phone": "292.786.5004x28933",
+        "servicePhone": "800895118"
+    },
+    "birthday": "1944-11-06",
+    "ip": "165.66.33.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Cold those fear strong. Stock glass include stop as herself. Themselves head book generation decade cost face white.",
+        "bio": "Behavior fact health into attention season radio.\nMeet pull newspaper culture activity. Everybody still leave capital rest sort."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
