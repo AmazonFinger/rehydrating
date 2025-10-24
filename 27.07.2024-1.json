@@ -1,0 +1,25 @@
+{
+    "name": "Nathaniel Lambert",
+    "age": 71,
+    "address": {
+        "street": "Jennifer Hill",
+        "city": "Lake Victormouth",
+        "state": "Connecticut",
+        "zip": "80963"
+    },
+    "contact": {
+        "phone": "001-853-748-6359x9833",
+        "servicePhone": "800789777"
+    },
+    "birthday": "1954-11-07",
+    "ip": "115.59.73.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Just always program rock. Civil yet determine public subject season member. Box friend real organization.\nConference minute hair loss door. Positive them item between very.",
+        "bio": "Collection serve stand goal tend together. Degree which music. Later significant short.\nEach leader ahead throw country. Paper PM management teacher mouth industry picture."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
