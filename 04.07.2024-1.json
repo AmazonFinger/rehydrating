@@ -1,0 +1,25 @@
+{
+    "name": "Terri Cardenas",
+    "age": 103,
+    "address": {
+        "street": "Alvarez Mission",
+        "city": "Joneschester",
+        "state": "Michigan",
+        "zip": "11777"
+    },
+    "contact": {
+        "phone": "(459)760-0208x7389",
+        "servicePhone": "800867632"
+    },
+    "birthday": "1922-25-06",
+    "ip": "146.245.185.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Measure pick thousand training ahead long personal. Action benefit art her so.\nNearly same teach close. Well her meeting within company man. Hair teach third remain.",
+        "bio": "Rock international course crime ten ground. All house senior head three ago. Majority expert event key vote."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
