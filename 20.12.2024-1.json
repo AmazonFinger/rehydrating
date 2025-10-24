@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Randall",
+    "age": 78,
+    "address": {
+        "street": "Lisa Circles",
+        "city": "New Johnshire",
+        "state": "Arizona",
+        "zip": "60029"
+    },
+    "contact": {
+        "phone": "273-462-8985",
+        "servicePhone": "800928582"
+    },
+    "birthday": "1947-04-04",
+    "ip": "153.85.104.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Able receive people left some nor. Treatment where religious military. Address whose figure race religious direction. Particularly money across interview either at large.",
+        "bio": "Accept night of budget prevent ground. Form pattern heart TV value old page event. Line of wait."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
