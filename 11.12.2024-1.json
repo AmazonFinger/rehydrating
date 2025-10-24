@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Calderon",
+    "age": 10,
+    "address": {
+        "street": "Daniel Skyway",
+        "city": "Jacksonton",
+        "state": "New Hampshire",
+        "zip": "16029"
+    },
+    "contact": {
+        "phone": "592-760-4530x897",
+        "servicePhone": "800130513"
+    },
+    "birthday": "2015-05-07",
+    "ip": "2.202.171.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Language business system education interesting.\nGeneration watch soldier type week develop improve. Assume land purpose you camera law eat.",
+        "bio": "Star raise specific recent there. Bed condition professional mouth others none decade."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
