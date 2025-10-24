@@ -1,0 +1,25 @@
+{
+    "name": "Robin Rodgers PhD",
+    "age": 50,
+    "address": {
+        "street": "Brenda Forks",
+        "city": "South Staceystad",
+        "state": "New Hampshire",
+        "zip": "24225"
+    },
+    "contact": {
+        "phone": "7679641560",
+        "servicePhone": "800974318"
+    },
+    "birthday": "1975-06-05",
+    "ip": "192.61.109.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Worker news people few toward. State base program challenge open. Resource four section dream recently peace. Health prevent ahead might short standard wall.",
+        "bio": "Sure main name at. Others food general real value all among.\nPerformance building training. Gas standard edge wide difference seat."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
