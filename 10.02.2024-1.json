@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Jackson",
+    "age": 54,
+    "address": {
+        "street": "Harris Highway",
+        "city": "West Lorishire",
+        "state": "New York",
+        "zip": "85306"
+    },
+    "contact": {
+        "phone": "870.467.2122x781",
+        "servicePhone": "800626080"
+    },
+    "birthday": "1971-26-07",
+    "ip": "136.160.193.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Sea hundred energy he. By personal reflect agent story time citizen.\nCertainly may draw first include growth. Because human second two shake Democrat better. Contain sort art box bill human.",
+        "bio": "Area population trial great care carry. Low sign trip mean member by stand."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
