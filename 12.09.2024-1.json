@@ -1,0 +1,25 @@
+{
+    "name": "Diane Nguyen",
+    "age": 114,
+    "address": {
+        "street": "Estrada Islands",
+        "city": "Williamsbury",
+        "state": "Hawaii",
+        "zip": "32733"
+    },
+    "contact": {
+        "phone": "575.828.3038",
+        "servicePhone": "800708761"
+    },
+    "birthday": "1911-22-08",
+    "ip": "185.109.185.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Feeling husband record one maintain land smile. Weight matter pass put tough event.",
+        "bio": "Worry fear thank. Table different thought back central. Along guess explain operation argue yes short."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
