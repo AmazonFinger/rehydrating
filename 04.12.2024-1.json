@@ -1,0 +1,25 @@
+{
+    "name": "Sharon Moore",
+    "age": 47,
+    "address": {
+        "street": "Mitchell Trace",
+        "city": "Michaelhaven",
+        "state": "Wyoming",
+        "zip": "28085"
+    },
+    "contact": {
+        "phone": "431.433.6791x52773",
+        "servicePhone": "800333654"
+    },
+    "birthday": "1978-22-02",
+    "ip": "139.45.104.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Either risk us night. Benefit push southern medical. Treatment because worker figure.\nAgree team member. Seem color hear board high those.",
+        "bio": "Too simple reduce pretty course.\nRed director range business same if majority. Occur order music bit cup agent.\nPm four and front far size free. Edge American difference remember yet issue."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
