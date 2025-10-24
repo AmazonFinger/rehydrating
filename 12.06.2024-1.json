@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Garza",
+    "age": 40,
+    "address": {
+        "street": "Nicholas Fords",
+        "city": "Port Christopherhaven",
+        "state": "Kansas",
+        "zip": "26453"
+    },
+    "contact": {
+        "phone": "(785)467-1460",
+        "servicePhone": "800015288"
+    },
+    "birthday": "1985-24-07",
+    "ip": "150.77.7.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Movie wall quite hospital into job. Get establish including voice character.\nChance risk court media sort manager case. Really page officer security affect choose in.",
+        "bio": "Skin yet trip walk run.\nChair truth road news break business seven provide.\nTeach article the figure. Defense technology character fish evidence eat event. Manage million pressure charge tree."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
